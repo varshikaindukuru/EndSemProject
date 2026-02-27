@@ -1,0 +1,183 @@
+/* Global layout */
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: #000000; /* shiny black background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #e5e5e5; /* light text for contrast */
+}
+
+/* Dashboard container */
+.dashboard-container {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+  padding: 2rem;
+  background: rgba(20, 20, 20, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Heading with neon glow */
+h2 {
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+  letter-spacing: 1px;
+}
+
+/* Ticket cards */
+.ticket-card {
+  background: #111111;
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin: 1rem auto;
+  max-width: 600px;
+  box-shadow: 0 6px 20px rgba(255,255,255,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.ticket-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 20px rgba(0,255,255,0.4);
+}
+
+.ticket-card h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.4rem;
+  color: #ffffff;
+}
+
+.ticket-card p {
+  margin: 0.25rem 0;
+  font-size: 1rem;
+  color: #cccccc;
+}
+
+/* Status badges with glowing colors */
+.status-badge {
+  display: inline-block;
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.status-open {
+  background: #00ff88;
+  box-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88;
+}
+
+.status-pending {
+  background: #ffaa00;
+  box-shadow: 0 0 10px #ffaa00, 0 0 20px #ffaa00;
+}
+
+.status-closed {
+  background: #888888;
+  box-shadow: 0 0 10px #888888, 0 0 20px #888888;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+input, textarea, select {
+  padding: 0.9rem;
+  border: 2px solid #333333;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #1a1a1a;
+  color: #e5e5e5;
+  transition: all 0.3s ease;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #00f0ff;
+  box-shadow: 0 0 12px #00f0ff;
+}
+
+/* Status dropdown */
+form select {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+form select:hover {
+  border-color: #00f0ff;
+  box-shadow: 0 0 0 4px rgba(0,240,255,0.3);
+}
+
+/* Buttons with neon glow */
+button {
+  background: linear-gradient(135deg, #00f0ff, #0066ff);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(0,240,255,0.6);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px rgba(0,240,255,0.9);
+}
+/* Auth (Login/Signup) */
+.auth-container {
+  width: 100%;
+  max-width: 520px;
+  padding: 2rem;
+  background: rgba(20, 20, 20, 0.9);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.auth-text {
+  margin-top: 1rem;
+  color: #cfcfcf;
+  font-size: 0.95rem;
+}
+
+.auth-text a {
+  color: #00f0ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-text a:hover {
+  text-decoration: underline;
+}
